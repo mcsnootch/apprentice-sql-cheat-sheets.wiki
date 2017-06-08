@@ -76,6 +76,21 @@ CREATE TABLE bookings (
 
 ## Inserting data into a table
 
+```sql
+INSERT INTO [tablename] VALUES (column1value, column2value);
+
+INSERT INTO [tablename] (columnA, columnB, columnC ) values (columnAvalue, columnBvalue, columnCvalue);
+```
+
+e.g.
+
+```
+INSERT INTO menu_items
+VALUES ( 'Dover Sole', 'Pan fried fish', 13 );
+
+INSERT INTO bookings ( reservation_name, number_attending, reservation_date)
+VALUES ('Fairbanks', 4, to_date('2017-05-01 19:00', 'YYYY-MM-DD HH24:MI'));
+```
 
 ## Selecting data from a table
 
