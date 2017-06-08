@@ -14,9 +14,9 @@ mysql> QUIT;
 
 ## Creating and connecting to a database
 
-``
+```
 mysql> create database restaurant
-``
+```
 
 ```
 mysql> use restaurant;
