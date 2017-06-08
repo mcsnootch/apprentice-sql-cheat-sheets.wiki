@@ -1,11 +1,36 @@
-# Connecting to MySql
+## Starting, stopping and disconnecting
 
+```
+mysql.server start
+```
 
-# Creating and connecting to a database
+```
+mysql -u root
+```
 
+```
+mysql> QUIT;
+```
 
-# Listing the tables in a database and fields in a table
+## Creating and connecting to a database
 
+``
+mysql> create database restaurant
+``
+
+```
+mysql> use restaurant;
+```
+
+## Listing the tables in a database and fields in a table
+
+```
+mysql> show tables;
+```
+
+```
+mysql> describe [tablename];
+```
 
 ## Creating a table
 
@@ -43,7 +68,7 @@ CREATE TABLE menu_items (
 CREATE TABLE bookings ( 
     reservation_date datetime,
     reservation_name varchar(50),
-    number_attenting integer
+    number_attending integer
 );
 
 ```
