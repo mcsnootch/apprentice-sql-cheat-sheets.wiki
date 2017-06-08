@@ -1,0 +1,89 @@
+# Connecting to MySql
+
+
+# Creating and connecting to a database
+
+
+# Listing the tables in a database and fields in a table
+
+
+## Creating a table
+
+```sql
+
+CREATE TABLE [tablename] (
+    [columnanme] [datatype],
+    [columnname] [datatype]
+)
+
+```
+Data types
+
+| name | description |
+|-------|------------|
+|integer | 4-byte whole number|
+|varchar(x) | Variable length string up to x characters long |
+|date | A date e.g. 1st May 1984 |
+|datetime | A date and time e.g. 1st May 1984 15:57:23 |
+
+More at [MySql Data Types](https://dev.mysql.com/doc/refman/5.7/en/data-types.html)
+
+
+e.g.
+
+```sql
+
+CREATE TABLE menu_items (
+    name varchar(50),
+    description varchar(200),
+    price integer
+);
+
+
+CREATE TABLE bookings ( 
+    reservation_date datetime,
+    reservation_name varchar(50),
+    number_attenting integer
+);
+
+```
+
+
+## Inserting data into a table
+
+
+## Selecting data from a table
+
+```sql
+
+SELECT * FROM [tablename];
+
+SELECT [columnname], [columnname],  FROM [tablename];
+
+SELECT * FROM [tablename] WHERE [columnname] = [columnvalue]
+
+```
+
+e.g. 
+
+```sql
+SELECT name, price, description
+  FROM menu
+ WHERE price < 10
+
+SELECT * 
+  FROM bookings
+
+SELECT reservation_date, reservation_name
+  FROM bookings 
+ WHERE reservation_name = 'Fairbanks'
+
+```
+
+## Updating data
+
+## Deleting data
+
+```sql
+   DELETE FROM [tablename] WHERE [columnname] = [somevalue]
+```
