@@ -1,3 +1,7 @@
+[Starting, stopping and disconnecting](#Starting-stopping-and-disconnecting)
+
+[Creating and connecting to a database](#Creating-and-connecting-to-a-database)
+
 ## Starting, stopping and disconnecting
 
 ```
