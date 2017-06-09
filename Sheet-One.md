@@ -48,6 +48,7 @@ CREATE TABLE [tablename] (
 )
 
 ```
+
 Data types
 
 | name | description |
@@ -161,5 +162,6 @@ UPDATE menu_items
 ## Deleting data
 
 ```sql
-   DELETE FROM [tablename] WHERE [columnname] = [somevalue]
+DELETE FROM [tablename] 
+ WHERE [columnname] = [somevalue]
 ```
