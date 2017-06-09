@@ -50,8 +50,8 @@ mysql> describe [tablename];
 
 ## Creating a table
 
-```sql
 
+```sql
 CREATE TABLE [tablename] (
     [columnanme] [datatype],
     [columnname] [datatype]
