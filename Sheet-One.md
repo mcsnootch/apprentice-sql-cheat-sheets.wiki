@@ -83,7 +83,7 @@ CREATE TABLE bookings (
 ```sql
 INSERT INTO [tablename] VALUES (column1value, column2value);
 
-INSERT INTO [tablename] (columnA, columnB, columnC ) values (columnAvalue, columnBvalue, columnCvalue);
+INSERT INTO [tablename] (columnA, columnB, columnC ) VALUES (columnAvalue, columnBvalue, columnCvalue);
 ```
 
 e.g.
@@ -125,6 +125,21 @@ SELECT reservation_date, reservation_name
 ```
 
 ## Updating data
+
+```sql
+
+UPDATE [tablename] SET [columnname] = [newvalue] 
+WHERE [some_criteria]
+
+```
+
+e.g. 
+
+```sql
+UPDATE menu_items
+   SET name = 'Duck Soup'
+ WHERE name = 'Consomme De Canard'
+```
 
 ## Deleting data
 
