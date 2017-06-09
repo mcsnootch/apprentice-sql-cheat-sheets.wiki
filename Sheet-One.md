@@ -2,6 +2,8 @@
 
 [Creating and connecting to a database](#Creating-and-connecting-to-a-database)
 
+[Listing tables and fields](#listing-the-tables-in-a-database-and-fields-in-a-table)
+
 ## Starting, stopping and disconnecting
 
 ```
