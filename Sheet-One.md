@@ -128,8 +128,9 @@ SELECT reservation_date, reservation_name
 
 ```sql
 
-UPDATE [tablename] SET [columnname] = [newvalue] 
-WHERE [some_criteria]
+UPDATE [tablename] 
+   SET [columnname] = [newvalue] 
+ WHERE [some_criteria]
 
 ```
 
@@ -139,6 +140,10 @@ e.g.
 UPDATE menu_items
    SET name = 'Duck Soup'
  WHERE name = 'Consomme De Canard'
+
+UPDATE menu_items
+   SET price = 300, description = 'Etruscan crabs simmered in saffron and premier cru champagne'
+ WHERE name = 'Oligarchs Crab'
 ```
 
 ## Deleting data
