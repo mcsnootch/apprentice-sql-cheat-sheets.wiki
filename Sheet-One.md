@@ -88,7 +88,7 @@ INSERT INTO [tablename] (columnA, columnB, columnC ) VALUES (columnAvalue, colum
 
 e.g.
 
-```
+```sql
 INSERT INTO menu_items
 VALUES ( 'Dover Sole', 'Pan fried fish', 13 );
 
