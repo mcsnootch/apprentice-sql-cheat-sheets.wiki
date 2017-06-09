@@ -141,6 +141,10 @@ SELECT reservation_date, reservation_name
   FROM bookings 
  WHERE reservation_name = 'Fairbanks'
 
+SELECT *
+  FROM menu_items
+ WHERE price < 18
+   AND name like '%fish%'
 ```
 
 ## Updating data
@@ -161,7 +165,8 @@ UPDATE menu_items
  WHERE name = 'Consomme De Canard'
 
 UPDATE menu_items
-   SET price = 300, description = 'Etruscan crabs simmered in saffron and premier cru champagne'
+   SET price = 300, 
+       description = 'Etruscan crabs simmered in saffron and premier cru champagne'
  WHERE name = 'Oligarchs Crab'
 ```
 
