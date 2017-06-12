@@ -169,3 +169,20 @@ UPDATE menu_items
 DELETE FROM [tablename] 
  WHERE [columnname] = [somevalue]
 ```
+
+## Changing a table - add a column
+
+```sql
+ALTER TABLE [tablename]
+ ADD COLUMN [columnname] [datatype]
+```
+
+## More selection - joining tables
+
+```sql
+SELECT * 
+  FROM [table_1]
+  JOIN [table_2]
+    ON [table_1].[id_column] = [table_2].[id_column]
+```
+
