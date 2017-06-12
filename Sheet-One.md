@@ -190,14 +190,14 @@ SELECT *
 
 ### Before the fact
 
-``sql
+```sql
 CREATE TABLE [tablename] (
    id integer,
    PRIMARY KEY (id)
 );
 ```
 or
-``sql
+```sql
 CREATE TABLE [tablename] (
    id integer PRIMARY KEY
 );
@@ -210,7 +210,23 @@ ALTER TABLE [tablename] ADD CONSTRAINT PRIMARY KEY (id);
 ```
 
 
-## Constraints - Foregin key
+## Constraints - Foreign key
+
+### Before the fact
+
+```sql
+CREATE TABLE [tablename] (
+   id integer PRIMARY KEY,
+   foo_id integer,
+   FOREIGN KEY (foo_id) REFERENCES [othertable](id);
+)
+```
+
+### After the fact
+
+```sql
+ALTER TABLE [tablename] ADD CONSTRAINT FOREIGN KEY (id) REFERENCES [othertable](id);
+```
 
 ## Constraints - Unique
 
