@@ -229,5 +229,33 @@ ALTER TABLE [tablename] ADD CONSTRAINT FOREIGN KEY (id) REFERENCES [othertable](
 ```
 
 ## Constraints - Unique
+### Before the fact
+```sql
+CREATE TABLE foo (
+    id integer,
+    UNIQUE (id)
+);
+```
+or
+```sql
+CREATE TABLE foo (
+    id integer UNIQUE
+);
+```
 
+### After the fact:
+```sql
+ALTER TABLE foo ADD CONSTRAINT UNIQUE (column);
+```
 ## Constraints - Not Null
+
+### Before the fact
+```sql
+CREATE TABLE foo (
+    id integer NOT NULL
+);
+```
+### After the fact:
+```sql
+ALTER TABLE foo MODIFY id NOT NULL;
+```
