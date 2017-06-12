@@ -186,3 +186,32 @@ SELECT *
     ON [table_1].[id_column] = [table_2].[id_column]
 ```
 
+## Constraints - Primary key
+
+### Before the fact
+
+``sql
+CREATE TABLE [tablename] (
+   id integer,
+   PRIMARY KEY (id)
+);
+```
+or
+``sql
+CREATE TABLE [tablename] (
+   id integer PRIMARY KEY
+);
+```
+
+### After the fact
+
+```sql
+ALTER TABLE [tablename] ADD CONSTRAINT PRIMARY KEY (id);
+```
+
+
+## Constraints - Foregin key
+
+## Constraints - Unique
+
+## Constraints - Not Null
