@@ -1,19 +1,3 @@
-[Starting, stopping and disconnecting](#Starting-stopping-and-disconnecting)
-
-[Creating and connecting to a database](#Creating-and-connecting-to-a-database)
-
-[Listing tables and fields](#listing-the-tables-in-a-database-and-fields-in-a-table)
-
-[Creating tables](#Creating-a-table)
-
-[Inserting data](#Inserting-data-into-a-table)
-
-[Selecting data](#Selecting-data-from-a-table)
-
-[Updating data](#Updating-data)
-
-[Deleting data](#Deleting-data)
-
 ## Starting, stopping and disconnecting
 
 ```
@@ -146,6 +130,15 @@ SELECT *
  WHERE price < 18
    AND name like '%fish%'
 ```
+
+## Counting things
+
+```sql
+SELECT count(*) 
+  FROM [tablename]
+ WHERE [criteria]
+```
+
 
 ## Updating data
 
